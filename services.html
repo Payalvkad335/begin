@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Begins IngoTech</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome for menu icon (Crucial for the hamburger icon to appear) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Configure Tailwind for Inter font and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ingo-blue': '#2563eb', // A bright blue for accents (Blue 600)
+                        'ingo-dark': '#1f2937', // Dark gray background for some sections (Gray 800/Slate 800 blend)
+                        'ingo-light': '#f9fafb', // Off-white for background (Gray 50)
+                        'ingo-text': '#374151', // Dark text (Gray 700)
+                        'primary-blue': '#2563eb', // Define primary blue for consistency
+                        'accent-orange': '#f97316', // Define accent orange for CTA/hover
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensures the Inter font is used */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    </style>
+</head>
+<body class="bg-white font-sans text-ingo-text">
+
+    <!-- Header & Navigation -->
+    <!-- Added sticky and z-index for header to stay visible on scroll -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <!-- Main header container: flex layout for desktop and mobile alignment -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4 relative">
+
+            <!-- Logo -->
+            <div class="logo flex items-center space-x-2">
+                <!-- Replaced image with text logo for consistent rendering in all environments -->
+                <img src="images/logo1.png.jpeg" alt="Begins Infotech Logo" class="h-10 w-auto" style="height: 100px;">
+            </div>
+
+            <!-- Desktop Navigation Links (Hidden by default, Visible on large screens) -->
+            <nav class="hidden lg:flex space-x-8 items-center">
+                <ul class="flex space-x-6">
+                    <li><a href="index.html" class="font-semibold text-ingo-blue hover:text-accent-orange transition duration-200">Home</a></li>
+                    <li><a href="services.html" class="text-ingo-text hover:text-ingo-blue transition duration-200">Services</a></li>
+                    <li><a href="about.html" class="text-ingo-text hover:text-ingo-blue transition duration-200">About Us</a></li>
+                    <li><a href="insights.html" class="text-ingo-text hover:text-ingo-blue transition duration-200">Insights</a></li>
+                    <li><a href="career.html" class="text-ingo-text hover:text-ingo-blue transition duration-200">Careers</a></li>
+                </ul>
+                <a href="contact.html" class="px-5 py-2 bg-ingo-blue text-white font-medium rounded-full hover:bg-accent-orange transition duration-300 shadow-md">
+                    Contact
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button (Visible below large screens, Hidden on large screens) -->
+            <button class="menu-toggle lg:hidden p-2 rounded-lg text-ingo-blue hover:bg-gray-100 transition duration-150">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu (Hidden by default, Toggled by JS on mobile view) -->
+        <ul id="mobile-menu" class="
+            hidden 
+            lg:hidden
+            absolute top-full left-0 right-0
+            w-full 
+            bg-white 
+            shadow-xl 
+            p-4 
+            border-t border-gray-100
+            flex-col gap-2 z-40
+        ">
+            <!-- Links in mobile menu -->
+            <li><a href="index.html" class="text-primary-blue font-semibold hover:text-accent-orange transition block py-2 px-3 rounded-lg">Home</a></li>
+            <li><a href="services.html" class="text-ingo-text hover:text-primary-blue transition block py-2 px-3 rounded-lg">Services</a></li>
+            <li><a href="about.html" class="text-ingo-text hover:text-primary-blue transition block py-2 px-3 rounded-lg">About Us</a></li>
+            <li><a href="insights.html" class="text-ingo-text hover:text-primary-blue transition block py-2 px-3 rounded-lg">Insights</a></li>
+            <li><a href="career.html" class="text-ingo-text hover:text-primary-blue transition block py-2 px-3 rounded-lg">Careers</a></li>
+            <li><a href="contact.html" class="inline-block w-full bg-primary-blue text-white py-2 px-4 rounded-full hover:bg-accent-orange transition duration-300 text-center mt-2 shadow-md">Contact</a></li>
+        </ul>
+
+    </header>
+
+    <main>
+        <!-- Hero Banner Section -->
+        <section class="bg-ingo-dark py-20 sm:py-28 lg:py-32 text-center text-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 text-white">
+                    Our Digital Services
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300 max-w-4xl mx-auto">
+                    We provide a comprehensive suite of IT services to accelerate your business, from cloud infrastructure to custom AI solutions.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Core Capabilities Section -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-ingo-dark">
+                    Our Core Capabilities
+                </h2>
+                <p class="text-center text-lg text-gray-500 mb-12 max-w-2xl mx-auto">
+                    We combine deep industry knowledge with leading technology for scalable solutions.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Capability Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- Cloud Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4c-3.72 0-6.83 2.87-7.48 6.51C1.83 11.23 0 13.9 0 17c0 3.87 3.13 7 7 7h11c3.87 0 7-3.13 7-7 0-3.57-2.65-6.52-6.65-6.96zM13 17h-2v-3h2v3zm4 0h-2v-3h2v3zm-8 0H7v-3h2v3z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">Cloud Transformation</h4>
+                        <p class="text-gray-500 text-sm">
+                            Accelerate migration, manage hybrid environments, and optimize cloud costs with our certified experts.
+                        </p>
+                    </div>
+
+                    <!-- Capability Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- AI/Robot Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 4c-4.42 0-8 3.58-8 8v6h2v-6c0-3.31 2.69-6 6-6s6 2.69 6 6v6h2v-6c0-4.42-3.58-8-8-8zm-5.5 12c.83 0 1.5.67 1.5 1.5S7.33 19 6.5 19 5 18.33 5 17.5 5.67 16 6.5 16zm11 0c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">AI & Automation</h4>
+                        <p class="text-gray-500 text-sm">
+                            Integrate machine learning and robotic process automation to redefine efficiency and intelligence.
+                        </p>
+                    </div>
+
+                    <!-- Capability Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- Shield/Security Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 18.5c-3.13-1.15-5.69-4.14-6-8.5V6.3l6-2.8 6 2.8v4.7c.31 4.36-2.87 7.35-6 8.5zM11 11h2v6h-2z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">Cyber Security</h4>
+                        <p class="text-gray-500 text-sm">
+                            Protect critical assets with proactive threat detection, managed security services, and compliance.
+                        </p>
+                    </div>
+
+                    <!-- Capability Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- Data Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14h-2v-4h-4V7h2v4h4v6z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">Data & Analytics</h4>
+                        <p class="text-gray-500 text-sm">
+                            Leverage data warehousing, BI tools, and predictive models to gain a competitive edge.
+                        </p>
+                    </div>
+
+                    <!-- Capability Card 5 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- Lightbulb Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.86 0-7 3.14-7 7 0 3.47 2.52 6.36 6 6.89V19h-2v2h8v-2h-2v-.11c3.48-.53 6-3.42 6-6.89 0-3.86-3.14-7-7-7zm0 13c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">Digital Strategy</h4>
+                        <p class="text-gray-500 text-sm">
+                            Create a clear technology roadmap that aligns IT investment with core business objectives.
+                        </p>
+                    </div>
+
+                    <!-- Capability Card 6 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                        <div class="text-ingo-blue mb-4">
+                            <!-- Globe Icon -->
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.88-7-7.93 0-.62.08-1.21.21-1.79l6.59 1.76c.49.13 1.01.17 1.51.17s1.02-.04 1.51-.17l6.59-1.76c.13.58.21 1.17.21 1.79 0 4.05-3.05 7.44-7 7.93V14h-2v5.93zM15.01 12H9v-2h6.01v2z"/></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2 text-ingo-dark">Emerging Technologies</h4>
+                        <p class="text-gray-500 text-sm">
+                            Exploiting the potential of IoT, Blockchain, and Quantum computing for competitive advantage.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section class="py-16 sm:py-24 bg-ingo-light">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-ingo-dark">
+                    Our Process
+                </h2>
+                <p class="text-center text-lg text-gray-500 mb-16 max-w-2xl mx-auto">
+                    We follow a proven, agile methodology to ensure your project's success from concept to launch.
+                </p>
+
+                <div class="flex flex-col lg:flex-row justify-between items-start space-y-12 lg:space-y-0 lg:space-x-8">
+
+                    <!-- Process Step 1: Discover -->
+                    <div class="w-full lg:w-1/3 text-center">
+                        <div class="relative inline-flex items-center justify-center p-3 rounded-full bg-ingo-blue/10 mb-6">
+                            <!-- Search Icon -->
+                            <svg class="w-8 h-8 text-ingo-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-ingo-dark">1. Discover</h3>
+                        <p class="text-gray-500 text-sm max-w-sm mx-auto">
+                            We start by deeply understanding your goals, challenges, and user needs to define a clear project scope.
+                        </p>
+                    </div>
+
+                    <!-- Process Step 2: Design -->
+                    <div class="w-full lg:w-1/3 text-center">
+                        <div class="relative inline-flex items-center justify-center p-3 rounded-full bg-ingo-blue/10 mb-6">
+                            <!-- Design/Architecture Icon -->
+                            <svg class="w-8 h-8 text-ingo-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9.25 10m-.5 7l-5.4-5.4M12 6h.01M17.25 12h.01M17.25 15h.01M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9a9 9 0 01-9 9m-9-9a9 9 0 009-9"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-ingo-dark">2. Design</h3>
+                        <p class="text-gray-500 text-sm max-w-sm mx-auto">
+                            Our team creates intuitive UI/UX designs and technical architecture, focusing on scalability and user experience.
+                        </p>
+                    </div>
+
+                    <!-- Process Step 3: Deliver -->
+                    <div class="w-full lg:w-1/3 text-center">
+                        <div class="relative inline-flex items-center justify-center p-3 rounded-full bg-ingo-blue/10 mb-6">
+                            <!-- Rocket Icon -->
+                            <svg class="w-8 h-8 text-ingo-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 10.5V6a3.5 3.5 0 10-7 0v4.5m4.5 4.5h3m-3 0h-3m3 0v4.5m0-4.5h3m-3 0V6a3.5 3.5 0 10-7 0v4.5m4.5 4.5h3m-3 0h-3m3 0v4.5m0-4.5h3m-3 0v4.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-ingo-dark">3. Deliver</h3>
+                        <p class="text-gray-500 text-sm max-w-sm mx-auto">
+                            Through agile development sprints, rigorous testing, and seamless deployment, we deliver high-quality software.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Why Partner With Us / Advantage Section -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Left Side: Image/Placeholder -->
+                    <div class="bg-ingo-dark h-96 rounded-xl shadow-2xl flex items-center justify-center p-10">
+                        <h3 class="text-3xl sm:text-4xl font-extrabold text-white text-center">
+                            <img src="images/home.png" alt="Begins Infotech Logo" class="h-10 w-auto" style="height: 350px;">
+                        </h3>
+                    </div>
+
+                    <!-- Right Side: Advantage List -->
+                    <div class="space-y-8">
+                        <p class="text-ingo-blue font-semibold uppercase tracking-wider text-sm">
+                            THE BEGINS INGOTECH ADVANTAGE
+                        </p>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-ingo-dark">
+                            Why Partner With Us?
+                        </h2>
+                        <p class="text-lg text-gray-600">
+                            We don't just build software; we build partnerships. Our goal is to become a seamless extension of your team, dedicated to your success.
+                        </p>
+
+                        <ul class="space-y-6">
+                            <!-- Advantage 1 -->
+                            <li class="flex items-start space-x-3">
+                                <span class="text-ingo-blue flex-shrink-0 mt-1">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                </span>
+                                <div>
+                                    <h4 class="text-xl font-semibold text-ingo-dark">Expert Team</h4>
+                                    <p class="text-gray-500">Access our pool of vetted industry experts with deep experience in modern technologies.</p>
+                                </div>
+                            </li>
+
+                            <!-- Advantage 2 -->
+                            <li class="flex items-start space-x-3">
+                                <span class="text-ingo-blue flex-shrink-0 mt-1">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                </span>
+                                <div>
+                                    <h4 class="text-xl font-semibold text-ingo-dark">Custom Solutions</h4>
+                                    <p class="text-gray-500">We build bespoke solutions tailored precisely to your unique business challenges and goals.</p>
+                                </div>
+                            </li>
+
+                            <!-- Advantage 3 -->
+                            <li class="flex items-start space-x-3">
+                                <span class="text-ingo-blue flex-shrink-0 mt-1">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                </span>
+                                <div>
+                                    <h4 class="text-xl font-semibold text-ingo-dark">24/7 Dedicated Support</h4>
+                                    <p class="text-gray-500">Our work doesn't end at launch. We provide ongoing support to ensure your systems run smoothly.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ready to Start Project CTA Banner -->
+        <section class="bg-ingo-dark py-16 sm:py-20 text-center text-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mb-4" style="color: white;">
+                    Ready to Start Your Project?
+                </h2>
+                <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Let's discuss your ideas and how we can help you achieve your business objectives. Get in touch for a free consultation.
+                </p>
+                <a href="#contact" class="inline-block px-10 py-4 bg-accent-orange text-white font-semibold text-lg rounded-full shadow-xl hover:bg-orange-600 transition duration-300 transform hover:scale-105">
+                    Get a Free Quote
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bi-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3 style="color: orangered;">BEMKBegins Infotech</h3>
+                    <p>Transforming tomorrow, today. Global expertise, localized delivery.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 style="color: orangered;">Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Cloud</a></li>
+                        <li><a href="#services">AI</a></li>
+                        <li><a href="#services">Cyber</a></li>
+                        <li><a href="#insights">Insights Hub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 style="color: orangered;">Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 6th Floor,Gera'sImperium Rise, Mulshi,, Infotech Park (Hinjawadi),
+Pune, Pune City, Maharashtra, India, 411057</p>
+                    <p><i class="fas fa-envelope"></i>www.Bemkbeginsinfotech.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Begins Infotech. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.querySelector('.menu-toggle');
+            // Target the dedicated mobile menu list by its ID
+            const navLinks = document.querySelector('#mobile-menu'); 
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', () => {
+                    // Toggling the 'hidden' class to show/hide the menu
+                    navLinks.classList.toggle('hidden');
+                    // Toggling the 'flex-col' for correct mobile display when shown
+                    navLinks.classList.toggle('flex-col');
+
+                    // Optional: Change icon from bars to close (x)
+                    const icon = menuToggle.querySelector('i');
+                    if (navLinks.classList.contains('hidden')) {
+                        icon.classList.remove('fa-xmark');
+                        icon.classList.add('fa-bars');
+                    } else {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-xmark');
+                    }
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
